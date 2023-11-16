@@ -12,7 +12,4 @@ While there are separate workflows for the frontend and backend folder the gener
 - [ ] make deployment on staging environment continuous (on every pull-request merge deploy in kube cluster)
 - [ ] create production pipeline (keep that tag based)
 - [ ] run integration pipeline before deploying (if something was pushed on master directly)
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] implement actual test that get executed on workflow run
