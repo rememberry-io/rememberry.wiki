@@ -13,4 +13,4 @@
 <br>
 
 ## Components
-<img width="750px" src="https://github.com/rememberry-io/rememberry/assets/47634664/a0841d2a-8637-4e9a-8b16-7313f4547232">
+<img width="750px" src="https://github.com/rememberry-io/rememberry/assets/47634664/c7fcaa85-346a-4b1a-9a57-d9db6adc864e">
