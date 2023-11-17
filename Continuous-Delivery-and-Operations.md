@@ -13,3 +13,4 @@ While there are separate workflows for the frontend and backend folder the gener
 - [ ] create production pipeline (keep that tag based)
 - [ ] run integration pipeline before deploying (if something was pushed on master directly)
 - [ ] implement actual test that get executed on workflow run
+- [ ] improve caching for quicker action runner (maybe self host runner in kube cluster)
