@@ -12,4 +12,4 @@
 <br>
 
 # Components
-<img width="750px" src="https://github.com/rememberry-io/rememberry/assets/47634664/bdcb3394-aa2b-4701-ba80-fad8d41d022f">
+<img width="750px" src="https://github.com/rememberry-io/rememberry/assets/47634664/31df8f05-660c-49f3-9460-f6d45dbb4554">
