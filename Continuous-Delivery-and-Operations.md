@@ -12,6 +12,7 @@ While there are separate workflows for the frontend and backend folder the gener
  - changed to only fail ci when formatting fails
 - [x] make deployment on staging environment continuous (on every pull-request merge deploy in kube cluster)
 - [ ] create production pipeline (keep that tag based)
-- [ ] run integration pipeline before deploying (if something was pushed on master directly)
+- [x] run integration pipeline before deploying (if something was pushed on master directly)
+ - changed to only run test and formatting (in case something was pushed to master)
 - [ ] implement actual test that get executed on workflow run
 - [ ] improve caching for quicker action runner (maybe self host runner in kube cluster)
