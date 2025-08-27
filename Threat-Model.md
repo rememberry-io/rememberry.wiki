@@ -1,32 +1,4 @@
-# Cybersecurity Assessment - Rememberry Application
-
-## Executive Summary
-
-This document provides a comprehensive security assessment of the Rememberry application, covering authentication, database security, secret management, and deployment infrastructure. The application demonstrates good security fundamentals with room for improvement in several areas.
-
-## Technology Stack
-
-### Frontend
-- **Framework**: Next.js 14.2.1 with React 18.2.0
-- **State Management**: Zustand, React Query (TanStack)
-- **Type Safety**: TypeScript with strict typing
-- **API Communication**: tRPC with type-safe procedures
-- **Environment Validation**: @t3-oss/env-nextjs with Zod
-
-### Backend
-- **Runtime**: Node.js with Bun
-- **API Framework**: tRPC with standalone HTTP server
-- **Authentication**: Lucia Auth v3 with session-based authentication
-- **Database ORM**: Drizzle ORM with PostgreSQL
-- **Validation**: Zod for schema validation
-- **Secrets Management**: HashiCorp Vault (production/staging)
-
-### Infrastructure
-- **Container Orchestration**: Kubernetes
-- **Database Credentials**: Dynamic credentials via HashiCorp Vault
-- **Deployment**: Docker containers with multi-stage builds
-
----
+# Cybersecurity
 
 ## Authentication
 
