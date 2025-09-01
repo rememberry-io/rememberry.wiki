@@ -249,7 +249,6 @@
 - **Recommendation**:
   - API versioning strategy
   - Request/response size limits
-  - GraphQL query depth limiting (if migrating)
   - API documentation security guidelines
 
 ### Infrastructure Security
